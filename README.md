@@ -15,7 +15,7 @@ A portfolio project built to learn backend software engineering using Python and
 
 - [x] Project initialized
 - [x] Git repository initialized
-- [ ] First Git commit
+- [x] First Git commit
 - [ ] GitHub repository created
 - [ ] FastAPI installed
 - [ ] First API endpoint
